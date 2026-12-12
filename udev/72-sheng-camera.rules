@@ -1,5 +1,5 @@
 # Load the loopback module once the camera sensors have registered.
-ACTION=="add", SUBSYSTEM=="video4linux", KERNEL=="v4l-subdev*", ATTR{name}=="ov32d40 *|s5kjn1 *", RUN{builtin}+="kmod load v4l2loopback"
+ACTION=="add", SUBSYSTEM=="video4linux", KERNEL=="v4l-subdev*", ATTR{name}=="ov32d40 *|s5kjn1*", RUN{builtin}+="kmod load v4l2loopback"
 
 # Start the bridge for each loopback output.
 SUBSYSTEM!="video4linux", GOTO="sheng_camera_end"
